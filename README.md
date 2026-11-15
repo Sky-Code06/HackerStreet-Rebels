@@ -15,7 +15,7 @@
 **Architecture-First Web IDE & Extension with Continuous AST Constraint Enforcement, Real-Time Risk Scoring, AWS Cost Governance, and Autonomous SRE Self-Healing.**
 
 *Created by **Team HackerStreet Rebels** for the **AWS AI for Bharat Hackathon** (in partnership with Hack2Skill & YourStory).*  
-*Lead Architect: **Aakash Nair** ([@Sky-Code06](https://github.com/Sky-Code06)) · Team Lead: **Laavanya Gupta***
+*Architects: **Harshita Nagesh** ([@hash066](https://github.com/hash066)), **Sumanta Prusty** ([@sammy-20-wqz](https://github.com/sammy-20-wqz)), and **Aakash Nair** ([@Sky-Code06](https://github.com/Sky-Code06)) · Team Leader: **Laavanya Gupta***
 
 </div>
 
@@ -272,7 +272,10 @@ code --install-extension release/devforge-0.0.1.vsix
 * **Innovation Partner:** Hack2Skill
 * **Media Partner:** YourStory
 * **Team:** HackerStreet Rebels
-* **Lead Architect:** **Aakash Nair** ([@Sky-Code06](https://github.com/Sky-Code06))
+* **Architects:**
+  * **Harshita Nagesh** ([@hash066](https://github.com/hash066))
+  * **Sumanta Prusty** ([@sammy-20-wqz](https://github.com/sammy-20-wqz))
+  * **Aakash Nair** ([@Sky-Code06](https://github.com/Sky-Code06))
 * **Team Leader:** **Laavanya Gupta**
 
 ---
