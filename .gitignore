@@ -1,29 +1,55 @@
-# OS metadata
+# OS Metadata
 .DS_Store
 Thumbs.db
+desktop.ini
 
-# Node.js / Web
+# Node / Web / Package Managers
 node_modules/
+.pnpm-store/
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# Build outputs
+# Build outputs & Bundles
 dist/
 build/
 .next/
 out/
+.turbo/
+*.tsbuildinfo
 
-# Environment variables
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+ENV/
+
+# Rust
+target/
+**/*.rs.bk
+
+# Databases & Cache
+*.sqlite
+*.sqlite3
+*.db
+.cache/
+
+# Environment files
 .env
 .env.local
 .env.development.local
 .env.test.local
 .env.production.local
+!.env.example
 
-# IDE
-.vscode/
-.idea/
+# Editor temporary files
 *.swp
 *~
+.idea/
